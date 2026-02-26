@@ -16,7 +16,7 @@ export default async function Logo() {
   return (
     <Link
       href="/"
-      className={`text-2xl md:text-3xl font-bold relative flex items-center font-400 -translate-x-4 ${courier_Prime.className}`}
+      className={`text-2xl md:text-5xl lg:text-3xl font-bold relative flex items-center font-400 -translate-x-4 ${courier_Prime.className}`}
     >
       <Image
         src={
@@ -25,10 +25,9 @@ export default async function Logo() {
             : assets.logo_light_mode
         }
         alt="icon"
-        width={80}
-        className="translate-x-3"
+        className="translate-x-2 w-14 md:w-22 lg:w-16"
       />
-      <span className="absolute text-primary text-[1.1rem] md:text-[1.4rem] top-5 md:top-4 -right-3">
+      <span className="absolute text-primary text-[1.1rem] md:text-[1.9rem] lg:text-[1.4rem] top-2 md:top-4 lg:top-2 -right-3 md:-right-5 lg:-right-3">
         3
       </span>
       ASLEH
