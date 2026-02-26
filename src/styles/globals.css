@@ -5,3 +5,8 @@
 @theme {
   --color-primary: #005c26;
 }
+
+.hero-text {
+  background-clip: text;
+  background-image: linear-gradient(180deg, black , rgba(0, 0, 0, 0.349));
+}
