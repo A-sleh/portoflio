@@ -27,42 +27,40 @@ export default function Coder() {
           <span className="rounded-full w-3 h-3 bg-red-500 cursor-pointer"></span>
           <span className="rounded-full w-3 h-3 bg-amber-400 cursor-pointer"></span>
           <span className="rounded-full w-3 h-3 bg-green-400 cursor-pointer"></span>
-        </div> 
+        </div>
         <span>about-me.js</span>
       </header>
       <main className="coder-container  text-white p-4">
         <h6 className="mr-2 text-pink-500 ">
           const
-          <span className="mx-2 text-violet-500 ">
-            enginer
-          </span>{" "}
-          = <span className="mx-2 text-gray-500">{LEFT_BREASE}</span>
+          <span className="mx-2 text-violet-500 ">enginer</span> ={" "}
+          <span className="mx-2 text-gray-500">{LEFT_BREASE}</span>
         </h6>
-        <h6 className="text-md font-medium dark:text-black">
+        <h6 className="text-sm md:text-md font-medium dark:text-black">
           name:
-          <span className="text-lg text-green-400 font-light ml-2">
+          <span className="text-md md:text-lg text-green-400 font-light ml-2">
             '{USER_INFO.name}'
           </span>
         </h6>
-        <h6 className="text-md font-medium dark:text-black">
+        <h6 className="text-sm md:text-md font-medium dark:text-black">
           role:
-          <span className="text-lg text-green-400 font-light ml-2">
+          <span className="text-md md:text-lg text-green-400 font-light ml-2">
             '{USER_INFO.role}'
           </span>
         </h6>
-        <h6 className="text-md font-medium dark:text-black">
+        <h6 className="text-sm md:text-md font-medium dark:text-black">
           seniority:
-          <span className="text-lg text-green-400 font-light ml-2">
+          <span className="text-md md:text-lg text-green-400 font-light ml-2">
             '{USER_INFO.seniority}'
           </span>
         </h6>
-        <h6 className="text-md font-medium dark:text-black">
+        <h6 className="text-sm md:text-md font-medium dark:text-black">
           location:
-          <span className="text-lg text-green-400 font-light ml-2">
+          <span className="text-md md:text-lg text-green-400 font-light ml-2">
             '{USER_INFO.location}'
           </span>
         </h6>
-        <h6 className="text-md font-medium dark:text-black">
+        <h6 className="text-sm md:text-md font-medium dark:text-black">
           skills: <span className="text-gray-400">{LEFT_SQUARE}</span>
           <div className="skills">
             {USER_INFO.skills.map((sub_siklls, Idx) => {

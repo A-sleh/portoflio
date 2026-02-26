@@ -1,19 +1,18 @@
+import { Suspense } from "react"
+;
 import ToggleTheme from "@/components/Toggel-theme";
 import Button from "../shared/Button";
 import Logo from "../Logo";
 
-import { CgMenuGridR } from "react-icons/cg";
 import ToggleLanguage from "../Toggle-language";
-import { Suspense } from "react";
-
-const ICON_SIZE = 40;
+import ToggelOpenSidebar from "../Toggel-open-sidebar";
 
 export default function NavBar() {
   return (
-    <nav className="flex md:flex-col lg:flex-row justify-between items-center px-6 border-b dark:border-white">
+    <nav className="nav flex md:flex-col lg:flex-row justify-between items-center px-6 border-b dark:border-white sticky top-0">
       <Suspense
         fallback={
-          <div className="w-32 h-10 my-5 bg-gray-200 rounded-md animate-pulse" />
+          <div className="w-32 h-8 md:h-10 my-3 md:my-5 bg-gray-200 rounded-md animate-pulse" />
         }
         children={<Logo />}
       />
@@ -26,12 +25,7 @@ export default function NavBar() {
           Get in tuch
         </Button>
       </div>
-      <button className="md:hidden">
-        <CgMenuGridR
-          size={ICON_SIZE + 5}
-          className="p-2 rounded-full hover:bg-primary hover:text-white cursor-pointer transition-all"
-        />
-      </button>
+      <ToggelOpenSidebar />
     </nav>
   );
 }
