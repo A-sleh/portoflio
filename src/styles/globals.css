@@ -10,7 +10,78 @@
   backdrop-filter: blur(0.5rem);
 }
 
+/* start hero section  */
+
 .hero-text {
   background-clip: text;
-  background-image: linear-gradient(180deg, black , rgba(0, 0, 0, 0.349));
+  background-image: linear-gradient(180deg, black, rgba(0, 0, 0, 0.349));
 }
+
+/* end  hero section  */
+
+/*  start Tools section  */
+
+.carousel-container {
+  width: 100%;
+  overflow-x: hidden;
+  -webkit-mask: linear-gradient(
+    90deg,
+    transparent,
+    white 20%,
+    white 80%,
+    transparent
+  );
+  mask: linear-gradient(90deg, transparent, white 20%, white 80%, transparent);
+}
+
+.carousel-tracl {
+  display: flex;
+  width: max-content;
+  animation: moving-icons 30s linear infinite;
+
+  img {
+    flex: 0 0 auto;
+    transition: 0.4s;
+  }
+  .icon-container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+  }
+  .icon-container:hover span {
+    opacity: 100%;
+    transform: translateY(0%);
+  }
+
+  span {
+    text-transform: capitalize;
+    opacity: 0;
+    /* margin-top: 5px; */
+    font-weight: bold;
+    flex: 0 0 auto;
+    transform: translateY(40%);
+    transition: 0.4s;
+  }
+
+  img:hover {
+    transform: scale(1.05);
+  }
+}
+
+.carousel-container:hover .carousel-tracl {
+  animation-play-state: paused;
+}
+
+@keyframes moving-icons {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* end Tools section  */
