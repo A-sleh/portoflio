@@ -22,6 +22,11 @@ import html5_icon from "./skills-icons/html5-svgrepo-com.svg";
 import js_icon from "./skills-icons/js-svgrepo-com.svg";
 import ts_icon from "./skills-icons/typescript-svgrepo-com.svg";
 
+// IMPORTING ABOUT ICONS
+import deployment_icon from "./about/hosting-svgrepo-com.svg";
+import system_analysis_icon from "./about/analysis-graph-svgrepo-com.svg";
+import web_development_icon from "./about/programing-svgrepo-com.svg";
+
 export const assets = {
   logo_light_mode,
   logo_dark_mode,
@@ -44,4 +49,7 @@ export const assets = {
   js_icon,
   ts_icon,
   react_icon,
+  deployment_icon,
+  system_analysis_icon,
+  web_development_icon,
 };
